@@ -1,0 +1,10 @@
+{
+  "name": "YARI — Social Voice Chat",
+  "description": "Social voice chat rooms with up to 20 microphone seats, real-time messaging, virtual gifts, VIP rankings, and moderation controls.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

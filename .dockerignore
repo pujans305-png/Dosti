@@ -1,0 +1,6 @@
+node_modules/
+.aistudio/
+dev-dist/
+public/assets/aistudio/
+.git/
+*.log
